@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+CLAUDE.md
+PROJECT_BRIEF.md
+SESSION_LOG.md
+LESSONS.md
